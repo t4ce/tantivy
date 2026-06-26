@@ -126,6 +126,7 @@ columnar-zstd-compression = ["columnar/zstd-compression"]
 
 failpoints = ["fail", "fail/failpoints"]
 unstable = []                            # useful for benches.
+trueos-blueprint = []
 
 quickwit = ["sstable", "futures-util", "futures-channel"]
 

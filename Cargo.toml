@@ -14,6 +14,9 @@ edition = "2021"
 rust-version = "1.86"
 exclude = ["benches/*.json", "benches/*.txt"]
 
+[package.metadata.trueos-blueprint]
+rewrite-std-imports = false
+
 [dependencies]
 oneshot = "0.1.13"
 base64 = "0.22.0"

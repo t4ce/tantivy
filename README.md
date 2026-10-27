@@ -58,6 +58,13 @@ Distributed search is out of the scope of Tantivy, but if you are looking for th
 
 ## Getting started
 
+From the TRUEOS-Blueprints root, `cargo bp tantivy` packs `dist/tantivy-demo.bp`
+from the existing `examples/json_field.rs` example. The `trueos-blueprint`
+feature enables stopwords, stemming and LZ4 compression for its in-memory index.
+The demo exercises document indexing and JSON field queries. Persistent indexes
+using mmap/fs4 still need a TRUEOS backend; the library's normal default features
+are unchanged.
+
 Tantivy works on stable Rust and supports Linux, macOS, and Windows.
 
 - [Tantivy's simple search example](https://tantivy-search.github.io/examples/basic_search.html)

@@ -122,11 +122,6 @@ criterion = { version = "0.8", default-features = false }
 version = "0.5.0"
 features = ["failpoints"]
 
-[profile.release]
-opt-level = 3
-debug = false
-debug-assertions = false
-
 [profile.bench]
 opt-level = 3
 debug = true
